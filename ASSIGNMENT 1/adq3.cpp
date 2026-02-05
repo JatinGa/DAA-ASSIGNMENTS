@@ -14,3 +14,4 @@ int main() {
     cout << A[N - 1] + A[N - 2];
     return 0;
 }
+a
